@@ -1,4 +1,3 @@
-# CHEAT SHEET JAVA
 ## Init array
 No | Description | Example
 --- | --- | --- 
